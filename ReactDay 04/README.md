@@ -1,16 +1,72 @@
-# React + Vite
+# React Journey — Day 04
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Props, Reusable Components & Product Cards
 
-Currently, two official plugins are available:
+This repository contains my Day 04 React learning practice, focused on understanding Props, component reusability, and passing data between components.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📚 Topics Covered
 
-## React Compiler
+- Introduction to Props
+- Parent and Child Components
+- Passing Props
+- Receiving Props
+- Props Destructuring
+- Default Props
+- Props with Arrays
+- Props with Objects
+- Nested Object Destructuring
+- Reusable Components
+- Props vs State
+- Rendering Lists using `.map()`
+- Using unique keys in React lists
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Mini Project: Product Cards
 
-## Expanding the ESLint configuration
+Built a responsive Product Cards interface using React components and Tailwind CSS.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Features
+
+- Reusable Product Card components
+- Dynamic product rendering using `.map()`
+- Product data managed through an array of objects
+- Dynamic product names, prices, and images
+- Props destructuring
+- Responsive CSS Grid layout
+- Tailwind CSS styling
+
+## 🛠️ Technologies Used
+
+- React.js
+- JavaScript (ES6+)
+- JSX
+- Tailwind CSS
+- Vite
+
+## 📂 Project Structure
+
+```text
+ReactDay 04/
+├── src/
+│   ├── assets/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── ...
+├── public/
+├── index.html
+├── package.json
+└── README.md
+
+
+## 💡 Key Learning
+
+Learned how to pass data from parent components to child components using Props, reuse components, render dynamic lists using `.map()`, and build responsive interfaces.
+
+## 🎯 Learning Goal
+
+Building a strong foundation in React by practicing components, Props, reusable UI structures, and dynamic data rendering.
+
+---
+
+**Part of my React Learning Journey — Day 04**
+
+Continuously learning, building, and improving! 🚀
